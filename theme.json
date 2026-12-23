@@ -1,4 +1,6 @@
 {
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
 	"settings": {
 		"appearanceTools": true,
 		"color": {
@@ -259,7 +261,5 @@
 			"name": "portfolio-flame",
 			"title": "ポートフォリオ フレーム"
 		}
-	],
-	"version": 3,
-	"$schema": "https://schemas.wp.org/wp/6.8/theme.json"
+	]
 }
